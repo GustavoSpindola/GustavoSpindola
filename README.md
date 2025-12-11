@@ -1,11 +1,15 @@
-# 👨🏻‍💻 Hi, I'm Gustavo!
+# 👨🏻‍💻 Olá, eu sou o Gustavo!
 <p>
   
-I'm a Software Information Systems student passionate about technology and software development.  
-I enjoy learning new tools, building projects, and improving my skills every day.
 
-🚀 Always learning and creating.
+Sou estudante de Sistemas de Informação e apaixonado por tecnologia e desenvolvimento de software.  
+Gosto de aprender novas ferramentas, criar projetos e evoluir todos os dias.
+
+🚀 Sempre aprendendo e construindo.
 </p>
+<br>
+
+<h2>Tecnologias: </h2>
 <br>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" height="40"/>
@@ -15,3 +19,6 @@ I enjoy learning new tools, building projects, and improving my skills every day
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"  width="40" height="40"/>
 
 </p>
+<br>
+
+![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
