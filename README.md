@@ -6,7 +6,12 @@ Sou estudante de Sistemas de Informação e apaixonado por tecnologia e desenvol
 Gosto de aprender novas ferramentas, criar projetos e evoluir todos os dias.
 
 🚀 Sempre aprendendo e construindo.
+<br>
+
 </p>
+
+![Gustavo's Github Stats Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GustavoSpindola&theme=solarized_dark&hide_border=true)
+
 <br>
 
 <h2>Tecnologias: </h2>
