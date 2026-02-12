@@ -17,6 +17,7 @@ Gosto de aprender novas ferramentas, criar projetos e evoluir todos os dias.
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"  width="40" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"  width="40" height="40"/>
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoSpindola&layout=compact&cache_seconds=1)
 
 </p>
 <br>
